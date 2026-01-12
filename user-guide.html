@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoodTunes – User Guide</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+  rel="stylesheet"
+/>
+    <link rel="stylesheet" href="user-guide.css" />
+
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica,
+          Arial, sans-serif;
+        background: #fafafa;
+        color: #111;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* TikTok-style header */
+      .header {
+        position: relative;
+        width: 100%;
+        height: 280px;
+        background: url("userguideheader.jpg") center / cover no-repeat;
+        display: flex;
+        align-items: flex-end;
+      }
+
+      .header::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to bottom,
+          rgba(0, 0, 0, 0) 30%,
+          rgba(0, 0, 0, 0.65) 100%
+        );
+      }
+
+      .header-content {
+        position: relative;
+        z-index: 1;
+        padding: 32px 24px;
+        color: #fff;
+        max-width: 800px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      .header-content h1 {
+        margin: 0;
+        font-size: 2.6rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .header-content .updated {
+        margin-top: 6px;
+        font-size: 0.95rem;
+        opacity: 0.9;
+      }
+
+      /* Content */
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 56px 24px 64px;
+      }
+
+      h2 {
+        margin-top: 44px;
+        font-size: 1.5rem;
+        letter-spacing: -0.01em;
+      }
+
+      p {
+        line-height: 1.75;
+        margin-top: 14px;
+        font-size: 1.02rem;
+        color: #1b1b1b;
+      }
+
+      footer {
+        margin-top: 64px;
+        padding-top: 24px;
+        border-top: 1px solid #ddd;
+        color: #666;
+        font-size: 0.9rem;
+      }
+
+      /* Mobile */
+      @media (max-width: 520px) {
+        .header {
+          height: 220px;
+        }
+        .header-content h1 {
+          font-size: 2.1rem;
+        }
+        .container {
+          padding-top: 44px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="topbar">
+  <img
+    src="logomoodtunes.png"
+    alt="MoodTunes logo"
+    class="topbar-logo"
+  />
+</header>
+
+
+    <!-- Header image (place userguideheader.jpg in the same folder as this file) -->
+   <header class="hero">
+  <div class="hero-card">
+    <div class="hero-content">
+      <h1>User Guide</h1>
+      <div class="updated">12-01-2026</div>
+    </div>
+  </div>
+</header>
+
+
+
+    <main class="container">
+      <p>
+         Hello and welcome to MoodTunes! <p/>
+
+         <p>
+         This guide is designed to provide an
+        overview of MoodTunes and explain how the application works.
+      </p>
+
+      <h2>What is MoodTunes?</h2>
+      <p>
+        MoodTunes is a web application that uses facial expression analysis to
+        recognize a user’s emotional state and suggest music that fits that
+        moment. The platform is designed to support music discovery in an
+        interactive and intuitive way, while always allowing the user to remain
+        in control of the experience.
+      </p>
+
+      <p>
+        Our aim is to help users explore music in a way that feels personal,
+        respectful, and engaging, without storing sensitive data or making
+        assumptions about the user.
+      </p>
+
+      <h2>Getting started</h2>
+      <p>
+        To begin using MoodTunes, users open the web application on a device with
+        a built-in camera. When starting a mood scan, the browser will ask for
+        permission to access the camera. This permission is required for
+        MoodTunes to function correctly, as the camera is used to analyze facial
+        expressions in real time.
+      </p>
+
+      <p>
+        MoodTunes will not activate the camera without explicit user consent.
+      </p>
+
+      <h2>Emotion recognition</h2>
+      <p>
+        Once camera access is granted, MoodTunes briefly analyzes the user’s
+        facial expression to detect a dominant emotion. This process happens
+        instantly and is only used to generate music suggestions within the
+        session.
+      </p>
+
+      <p>
+        No photos, videos, or recordings are saved during or after the analysis.
+        The detected emotion is not stored, shared, or linked to the user’s
+        identity.
+      </p>
+
+      <h2>Music recommendations</h2>
+      <p>
+        After an emotion is detected, MoodTunes presents music recommendations
+        that align with the user’s current mood. Users may also choose a
+        different musical direction if they prefer to shift or change their
+        emotional state.
+      </p>
+
+      <p>
+        If the application is connected to Spotify, playlists can be opened or
+        saved directly. When Spotify is not connected, MoodTunes still provides
+        curated music suggestions to guide the user.
+      </p>
+
+      <h2>Your privacy</h2>
+      <p>
+        Protecting user privacy is a core principle of MoodTunes. Camera access
+        is only used for live emotion detection and never for data storage. No
+        emotional profiles are created, and no personal data is sold or used for
+        advertising purposes.
+      </p>
+
+      <p>
+        MoodTunes is designed to be transparent about how user data is handled
+        and to respect user autonomy at all times.
+      </p>
+
+      <h2>Safety and responsible use</h2>
+      <p>
+        MoodTunes is intended as a creative and exploratory music tool. It does
+        not provide medical, psychological, or diagnostic feedback. The
+        application is designed to support positive experiences and should be
+        used responsibly.
+      </p>
+
+      <p>
+        By focusing on user choice and minimal data usage, MoodTunes aims to
+        create a safe and comfortable environment for all users.
+      </p>
+
+      <footer>© 2026 MoodTunes — User Guide
+            <br> Shugri Farah<b/r>
+      </footer>
+
+    </main>
+  </body>
+</html>
